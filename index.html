@@ -1,0 +1,345 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Agenda K-pop 2027 : concerts en France et en Europe, sorties, actus</title>
+<link rel="canonical" href="https://agenda-kpop.fr/"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:url" content="https://agenda-kpop.fr/"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="Agenda K-pop"><meta property="og:title" content="Agenda K-pop : concerts, sorties et actus"><meta property="og:description" content="Tape ta ville et trouve les concerts K-pop près de chez toi. Prix, places, règles des salles, singles et albums à venir.">
+<meta name="description" content="Dates des concerts K-pop en France, en Europe et dans le monde : cherche par ville, vois les prix, les places restantes et les règles des salles. Singles, albums et actus.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0a16);--ink:light-dark(#210a18,#ffeaf4);--mut:light-dark(#6d4a5e,#d3a9be);--line:light-dark(#f3cfe0,#4b2438);--blue:light-dark(#c4e8ff,#0f2c40);--hot:light-dark(#c4005f,#ff8cc2);--pink:#ff74b4;--dk:#210a18}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Gothic A1",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding-inline:max(16px,4vw)}
+h1,h2,h3,.big{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,4.5vw,40px)}p{margin:0}
+button,input,select{font:inherit;color:inherit;min-height:44px}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.chips button{border:2px solid var(--ink);background:none;border-radius:99px;padding:6px 16px;font-weight:600}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+section{padding-block:clamp(32px,5vw,60px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink)}
+nav .w{display:flex;gap:8px 18px;align-items:center;padding-block:8px;flex-wrap:wrap}
+nav a{color:inherit;font-weight:800;text-decoration:none;padding:10px 0}
+nav input{flex:1 1 150px;border:2px solid var(--ink);border-radius:99px;background:none;padding:0 16px}
+nav button{border:2px solid var(--hot);color:var(--hot);background:none;border-radius:99px;padding:0 16px;font-weight:600}
+nav button[aria-pressed=true]{background:var(--hot);color:var(--bg)}
+nav a[aria-current]{color:var(--hot);box-shadow:0 3px var(--hot)}[hidden]{display:none!important}
+@media(max-width:560px){nav button{padding:0 12px;font-size:15px}nav input{flex-basis:120px}}
+</style>
+<nav><div class="w"><a href="#accueil">Accueil</a><a href="#concerts">Concerts</a><a href="#sorties">Sorties</a><input id="q" type="search" placeholder="Chercher un groupe" aria-label="Chercher un groupe"><button id="fav" aria-pressed="false">♥ Mes artistes (<span id="nf">0</span>)</button></div></nav>
+<style>
+header{background:var(--pink);color:var(--dk);overflow:hidden}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center;padding-top:36px}
+h1{font-size:clamp(36px,6.4vw,64px)}header p{font-size:17px;margin-top:12px;max-width:34ch}
+.tk{display:grid;grid-template-columns:1fr 116px;color:var(--dk);transform:rotate(-1.5deg)}
+.tk>div{background:#fff;padding:20px;border-radius:14px}
+.tk>div+div{background:#fff36b;border-left:3px dashed var(--dk);display:grid;place-content:center;text-align:center;padding:10px;line-height:1.25}
+.tk .big{font-size:clamp(24px,3.8vw,38px);overflow-wrap:anywhere}.tk span{display:block;font-weight:600}.tk div+div .big{font-size:34px}
+.crowd{display:block;width:100%;height:clamp(100px,16vw,190px);margin-top:14px}
+@media(max-width:680px){.hero{grid-template-columns:1fr;padding-top:26px;gap:20px}.tk{grid-template-columns:1fr 100px}}
+</style>
+<header data-v="accueil"><div class="w hero"><div><h1>Agenda K‑pop</h1><p>Les concerts d’abord, puis les singles et les albums qui arrivent.</p></div>
+<div class="tk" aria-live="polite"><div><span>Prochain concert en France</span><div class="big" id="nA">…</div><span id="nT"></span><span id="nV"></span></div><div><span id="nL">dans</span><span class="big" id="nJ">–</span><span id="nU">jours</span></div></div></div>
+<svg class="crowd" id="crowd" aria-hidden="true" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1200 190"></svg></header>
+
+<style>
+.mo{font-size:19px;margin:30px 0 4px;color:var(--hot);text-transform:capitalize}
+.ev{display:grid;grid-template-columns:92px 1fr auto;gap:4px 18px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.ev .d{font:800 25px/1.05 Unbounded,"Arial Black",sans-serif}.ev .d small{display:block;font:600 14px/1.4 "Gothic A1",sans-serif;color:var(--mut)}
+.ev b{font-size:19px;font-weight:800;overflow-wrap:anywhere}.ev p{color:var(--mut);font-size:15px}.ev p strong{color:var(--ink)}
+.ev a{color:var(--mut);font-size:14px}.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:6px;padding:1px 8px;background:var(--ink);color:var(--bg);margin-left:6px;vertical-align:3px}
+.ac{display:flex;gap:6px}.ac button{width:44px;border:2px solid var(--line);background:none;border-radius:50%;font-size:19px;padding:0;color:var(--hot)}
+.ac .f[aria-pressed=true]{background:var(--hot);color:var(--bg);border-color:var(--hot)}.ac .cal{display:none}.dl .ac .cal{display:block}
+.vide{padding:22px 0;color:var(--mut)}
+#s-sorties{background:var(--blue)}#s-sorties .ev{border-color:color-mix(in srgb,var(--ink) 18%,transparent)}
+#s-sorties .mo{color:inherit}#s-sorties .tag{background:var(--hot)}
+.g2{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}.g2 .mo{grid-column:1/-1}
+summary{cursor:pointer;font-weight:800;padding:12px 0;min-height:44px}
+@media(max-width:860px){.g2{grid-template-columns:1fr}}
+@media(max-width:560px){.ev{grid-template-columns:70px 1fr auto;column-gap:10px}.ev .d{font-size:20px}.ac{flex-direction:column}}
+</style>
+<main><style>
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.go a{color:var(--dk);text-decoration:none;border-radius:16px;padding:22px 24px;background:#fff36b;font-weight:600}.go a+a{background:#c4e8ff}.go .big{display:block;font-size:26px;margin-bottom:6px}
+.go a:hover .big{text-decoration:underline}
+#news{display:grid;grid-template-columns:1fr 1fr;column-gap:44px;margin-top:20px}
+#news article{border-top:1px solid var(--line);padding:18px 0}#news article:first-child{grid-column:1/-1;border-top:3px solid var(--ink)}
+#news h3{font:800 20px/1.25 "Gothic A1",sans-serif;margin:2px 0 6px}#news article:first-child h3{font:800 clamp(22px,3.4vw,32px)/1.15 Unbounded,"Arial Black",sans-serif;margin:8px 0 10px}
+#news p{max-width:65ch}#news small{font-size:14px;color:var(--mut)}#news small a{color:inherit}
+.find{background:var(--pink);color:var(--dk);padding-block:clamp(28px,4vw,48px)}
+.find label{display:block;font-size:17px;margin-top:14px}.find form{display:flex;gap:10px;margin-top:0;align-items:stretch;max-width:760px}
+.find .in{flex:1;position:relative}.find input{width:100%;height:58px;border:3px solid var(--dk);border-radius:14px;background:#fff;color:var(--dk);font-size:20px;padding:0 16px;margin:0}
+#sug{position:absolute;z-index:4;left:0;right:0;top:62px;background:#fff;border:3px solid var(--dk);border-radius:14px;overflow:hidden}
+#sug button{display:block;width:100%;text-align:start;background:none;color:var(--dk);border:0;border-radius:0;padding:10px 16px;font-weight:600}#sug button:hover,#sug .on{background:#fff36b}#sug small{font-size:14px;font-weight:400}
+.find .chips button{border-color:var(--dk);color:var(--dk)}.find .chips [aria-pressed=true]{background:var(--dk);color:#fff}
+.zone{font-size:clamp(20px,3vw,26px);margin:34px 0 6px}.km{font-weight:800;color:var(--hot)}
+@media(max-width:760px){#news{grid-template-columns:1fr}}
+</style>
+<style>
+#pet{--c1:#ff74b4;--c2:#c4e8ff;background:color-mix(in srgb,var(--c1) 20%,var(--bg));padding-block:32px 40px}
+.pw{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:20px 40px;align-items:center}
+#ps svg{display:block;width:100%;height:auto;max-height:330px}
+#ps .bob{animation:bob 3.2s ease-in-out infinite}#ps .arm{transform-origin:196px 196px;animation:wav 1.6s ease-in-out infinite}#ps .eye{transform-box:fill-box;transform-origin:center;animation:bl 4.5s infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}@keyframes wav{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(11deg)}}@keyframes bl{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+#pl{display:grid;gap:10px;max-height:340px;overflow-y:auto;padding:2px}
+#pl p{background:var(--bg);border-radius:18px 18px 18px 4px;padding:12px 16px;justify-self:start;max-width:58ch;white-space:pre-wrap;overflow-wrap:anywhere}
+#pl p.me{background:var(--ink);color:var(--bg);justify-self:end;border-radius:18px 18px 4px 18px}#pl a{color:var(--hot);display:block;font-size:14px}
+.pf{display:flex;gap:8px;margin-top:12px}.pf input{flex:1;border:2px solid var(--ink);border-radius:99px;background:var(--bg);color:var(--ink);padding:0 18px;font-size:16px}
+.pf button{background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:0 20px;font-weight:800}
+#pet .chips{margin:12px 0 0}#pet .chips button{background:var(--bg);padding:4px 14px;font-size:15px}#pet .chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#pet h3{font-size:20px}.p2{display:grid;grid-template-columns:1.25fr 1fr;gap:28px 44px;margin-top:30px}
+#pr{list-style:none;margin:12px 0 0;padding:0}#pr li{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:8px;padding:6px 0;border-top:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
+#pr .n{font:800 22px Unbounded,"Arial Black",sans-serif}#pr li:first-child .n,#pr li:first-child b{font-size:28px}#pr b{overflow-wrap:anywhere}#pr button{width:44px;border:0;background:none;font-size:20px;font-weight:800;border-radius:50%}#pr button:disabled{opacity:.25}
+.look{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin-top:12px}.look label{flex:1 1 150px}.look label.c{flex:0 0 76px}.look input[type=color]{padding:4px}
+@media(max-width:760px){.p2{grid-template-columns:1fr}}
+@media(max-width:560px){.pw{grid-template-columns:1fr;gap:8px}#ps svg{max-height:230px}#pr li{grid-template-columns:32px 1fr auto}#pr li:first-child b{font-size:20px}#pr button{width:40px}.go{gap:10px;grid-template-columns:1fr 1fr}.go a{padding:14px 16px;font-size:14px}.go .big{font-size:18px}}
+</style>
+<section data-v="accueil" style="padding-block:24px"><div class="w"><div class="go"><a href="#concerts"><span class="big">Concerts</span>Tape ta ville ou ton pays pour voir les dates près de toi.</a><a href="#sorties"><span class="big">Sorties</span>Les singles, mini-albums et albums à venir.</a></div><button id="ins" class="det" style="margin-top:14px" hidden>Installer l’appli sur cet ordinateur</button><span id="im" role="status" style="margin-left:10px"></span></div></section>
+<section id="pet" data-v="accueil"><div class="w"><div class="pw"><div id="ps"></div><div><div id="pl" aria-live="polite"></div><div class="chips" id="pc"></div><form class="pf" id="pa" hidden><input id="pq" maxlength="400" autocomplete="off" aria-label="Pose une question"><button id="pb">Demander</button></form><p id="pn0" style="margin-top:10px;font-size:15px;color:var(--mut)" role="status"></p></div></div>
+<div class="p2"><div><h3>Mon classement</h3><ol id="pr"></ol><form class="pf" id="pd"><input id="pg" maxlength="50" autocomplete="off" placeholder="Ajouter un groupe" aria-label="Ajouter un groupe"><button>Ajouter</button></form><div class="chips" id="pp"></div></div>
+<div><h3>Sa tenue</h3><div class="look"><label>Son prénom<input id="pn" maxlength="24" autocomplete="off"></label><label class="c">Corps<input type="color" id="c1"></label></div><div class="chips" id="pf"></div></div></div>
+<style>
+#at{margin-top:36px;background:var(--bg);border-radius:20px;padding:24px;display:grid;grid-template-columns:200px 1fr;gap:8px 32px}
+#at h3{font-size:24px}#at h4{font:800 16px/1.4 "Gothic A1",sans-serif;margin:18px 0 0}#at .chips{margin-top:6px}#dz{margin-top:12px}#dc{display:block;width:min(100%,320px);margin-top:8px;background:#fff;border:3px dashed var(--hot);border-radius:16px;touch-action:none;cursor:crosshair}
+#ap{align-self:start;position:sticky;top:80px;background:color-mix(in srgb,var(--lc) 16%,var(--bg));border-radius:16px;text-align:center;padding:12px;font-weight:600}#ap svg{display:block;width:100%;height:auto;max-height:340px}
+.lf{fill:var(--lc)}.fx-pulse .gl{animation:pu 1.8s ease-in-out infinite;transform-origin:0 0}.fx-arc .lf{animation:arc 7s linear infinite}.fx-concert .lf{animation:co 2.6s ease-in-out infinite}.fx-etincelles .sp path{animation:pu2 2.2s ease-in-out infinite}.fx-etincelles .sp path:nth-child(2n){animation-delay:-.8s}.fx-etincelles .sp path:nth-child(3n){animation-delay:-1.5s}
+@keyframes pu{50%{transform:scale(1.22);opacity:.6}}@keyframes pu2{0%,100%{opacity:.15}50%{opacity:1}}@keyframes co{0%,100%{fill:var(--lc)}50%{fill:#fff}}@keyframes arc{0%,100%{fill:#ff7d9c}20%{fill:#ffd23f}40%{fill:#8fe388}60%{fill:#6cc7f2}80%{fill:#b79af0}}
+@media(max-width:560px){#at{grid-template-columns:1fr;padding:18px}#ap{position:static}#ap svg{max-height:220px}}
+</style>
+<div id="at"><div><div id="ap"></div></div><div><h3>Atelier à lightstick</h3><p id="ai0" style="margin-top:6px"></p><div class="chips" id="ag" role="group" aria-label="Groupe"></div>
+<h4>Forme</h4><div class="chips" id="a-shape"></div>
+<form class="pf" id="of"><input id="ob" maxlength="40" autocomplete="off" placeholder="Tape un objet : guitare, tortue…" aria-label="Tape un objet"><button id="oc">Créer</button></form>
+<div class="chips"><button data-p="dr" id="db" aria-expanded="false">Dessiner ma forme</button></div><p id="am" role="status" style="margin-top:6px;font-size:15px"></p>
+<div id="dz" hidden><p>Dessine le contour d’un seul trait, il se ferme et se remplit tout seul. Tu peux en ajouter plusieurs.</p><svg id="dc" viewBox="0 0 280 280" role="img" aria-label="Zone de dessin"></svg><div class="chips"><button data-p="du">Annuler le trait</button><button data-p="dx">Tout effacer</button><button data-p="dk">Utiliser mon dessin</button></div></div><h4>Effet de lumière</h4><div class="chips" id="a-fx"></div><h4>Manche</h4><div class="chips" id="a-pat"></div><h4>Déco</h4><div class="chips" id="a-deco"></div>
+<div class="look"><label>Gravure<input id="lg" maxlength="10" autocomplete="off" placeholder="Un prénom"></label><label class="c">Lumière<input type="color" id="c2"></label><label class="c">Manche<input type="color" id="hc"></label></div><div class="chips"><button data-p="luck">Surprends-moi</button><button data-p="zero">Recommencer</button></div></div></div></div></section>
+<section data-v="accueil"><div class="w"><h2>Actualités</h2><div id="news"></div></div></section>
+<section class="find" data-v="concerts"><div class="w"><h2>Concerts près de toi</h2><label for="lieu">Ta ville ou ton pays</label><form id="fl" role="search"><div class="in"><input id="lieu" autocomplete="off" placeholder="Lyon, Belgique, Séoul…"><div id="sug" hidden></div></div><button id="ef" type="button" hidden>Effacer</button></form><div class="chips" id="ck" role="group" aria-label="Distance" hidden></div><p id="ml" role="status" style="font-weight:600;margin-top:8px"></p></div></section>
+<section id="s-concerts" data-v="concerts" style="padding-top:20px"><div class="w"><div class="chips" id="cr" role="group" aria-label="Région"></div><div id="lc"><p class="vide">Chargement des dates…</p></div></div></section>
+<section id="s-sorties" data-v="sorties"><div class="w"><h2>Singles et albums</h2><div class="chips" id="cf" role="group" aria-label="Format"></div><div id="ls"></div><details><summary>Sortis ces derniers jours</summary><div class="g2" id="lp"></div></details></div></section>
+<style>
+#wait{columns:3 230px;gap:36px;margin-top:20px}#wait p{break-inside:avoid;padding:8px 0;border-top:1px solid var(--line)}#wait span{color:var(--mut);display:block;font-size:15px}
+#fm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:20px;align-items:end}
+label{font-weight:600;font-size:15px}label input,label select{display:block;width:100%;border:2px solid var(--dk);border-radius:10px;background:#fff;color:var(--dk);padding:0 12px;margin-top:4px;font-size:16px;color-scheme:light}
+#add{background:var(--pink);color:var(--dk)}form button{background:var(--dk);color:#fff;border:0;border-radius:10px;font-weight:800;padding:0 20px}
+footer{padding:28px 0 44px;font-size:14px;color:var(--mut)}footer a{color:inherit}footer p{max-width:75ch;margin-bottom:8px}
+</style>
+<section data-v="sorties"><div class="w"><h2>Attendus, sans date précise</h2><p style="margin-top:8px;color:var(--mut)">Annonces et projets rapportés par des sites de fans, à confirmer par les agences.</p><div id="wait"></div></div></section>
+<section id="add" data-v="concerts sorties"><div class="w"><h2>Ajouter une date</h2><p id="sv" style="margin-top:8px">Un concert ou une sortie qui manque ? Ajoute-la, toi seul la verras.</p>
+<form id="fm"><label>Type<select id="iT"><option>Concert</option><option>Single</option><option>Mini-album</option><option>Album</option></select></label><label>Artiste<input id="iA" required maxlength="80"></label><label>Date<input id="iD" type="date" required></label><label>Tournée ou titre<input id="iN" maxlength="120"></label><label>Ville et salle<input id="iC" maxlength="120"></label><button>Ajouter</button></form><p id="msg" role="status" style="margin-top:10px;font-weight:600"></p></div></section></main>
+<style>
+.det{border:2px solid var(--ink);background:none;border-radius:99px;font-weight:600;padding:4px 16px;margin-top:8px}
+dialog{border:0;border-radius:18px;padding:0;width:min(640px,calc(100% - 24px));max-height:88vh;background:var(--bg);color:var(--ink);overflow:auto}dialog::backdrop{background:#210a18b3}
+.dh{background:var(--pink);color:var(--dk);padding:22px 24px;display:grid;grid-template-columns:1fr 44px;gap:10px}.dh .big{font-size:28px;overflow-wrap:anywhere}.dh button{background:#fff;color:var(--dk);border:0;border-radius:50%;font-size:22px;height:44px;padding:0}
+.db{padding:20px 24px 28px}.st{border-radius:12px;padding:14px 18px;color:var(--dk);background:#fff36b}.st b{display:block;font-size:20px}.st.ok{background:#b9f3cf}.st.non{background:#8a1750;color:#fff}
+.db h3{font-size:18px;margin:24px 0 6px}.db ul{margin:0;padding-inline-start:20px}.db li{margin:4px 0}.db a{color:var(--hot);font-weight:600}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0 28px}.fin{font-size:14px;color:var(--mut);margin-top:20px}
+@media(max-width:560px){dialog{width:100%;max-width:none;margin:auto 0 0;border-radius:18px 18px 0 0}}
+</style><dialog id="fd" aria-labelledby="ft"></dialog>
+<footer><div class="w"><p>Dates relevées le <span id="maj">26 décembre 2026</span>. La liste n’est pas exhaustive et une date peut bouger : vérifie sur la billetterie officielle avant de réserver. Les heures de sortie sont à l’heure de Paris.</p><p>Sources : <span id="src"></span></p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),
+pd=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)},iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),
+fm=(d,o)=>pd(d).toLocaleDateString('fr-FR',o),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),today=()=>iso(new Date());
+let pet={kind:'pet',name:'Lumi',rank:[],shape:'etoile',c1:'',c2:''},pend=new Map;let lieu=null,rad=300,V=null,D={concerts:[],actus:[],sorties:[],sansDate:[],sources:{}},mine=[],fol=new Set,onlyF=false,reg='fr',fmt='',col=null,dls=null,all=[];
+const REG=[['fr','France'],['eu','Europe'],['as','Asie'],['mo','Ailleurs'],['','Partout']],FMT=[['','Tout'],['Single','Singles'],['Mini-album','Mini-albums'],['Album','Albums']];
+try{const p=JSON.parse(localStorage.kpop||'{}');lieu=p.lieu||null;rad=p.rad||300;reg=p.reg??'fr';fmt=p.fmt??'';fol=new Set(p.fol||[]);mine=p.mine||[];if(p.pet)pet={...pet,...p.pet}}catch{}
+const keep=()=>{try{localStorage.kpop=JSON.stringify({lieu,rad,reg,fmt,fol:[...fol],mine,pet})}catch{}};
+// foule de lightsticks
+{const top=['<circle r="21"/>','<path d="M0 20C-34-4-18-28 0-11 18-28 34-4 0 20Z"/>','<path d="M0-25 7-8 25-7 11 5 16 23 0 13-16 23-11 5-25-7-7-8Z"/>'],cl=['#fff36b','#fff','#c4e8ff'];let s='';
+for(let l=0;l<3;l++)for(let i=0;i<17;i++){const x=i*76+l*27-20,y=48+l*34+((i*37+l*19)%34),r=((i*13+l*7)%19)-9;s+=`<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-6" y="16" width="12" height="190" rx="5" fill="${['#e0479a','#b01f6d','#210a18'][l]}"/><g fill="${cl[(i+l)%3]}">${top[(i*2+l)%3]}</g><circle cx="-7" cy="-6" r="4" fill="#fff" opacity=".8"/></g>`}
+$('crowd').innerHTML=s}
+const keys=e=>[...e.a.split(', '),...(e.k||'').split('|')].filter(Boolean),isF=e=>keys(e).some(k=>fol.has(k)),end=e=>e.e||e.d;
+const hit=e=>{const q=norm($('q').value.trim());return(!onlyF||isF(e))&&(!q||norm([e.a,e.k,e.t,e.c,e.p,e.v].join(' ')).includes(q))};
+function row(e,km){km=typeof km==='number'&&e.km!=null?e.km:null;const i=all.push(e)-1,s=D.sources[e.u],o={weekday:'short'},m=e.e&&e.e!==e.d,sm=m&&e.e.slice(0,7)===e.d.slice(0,7);
+const day=m?pd(e.d).getDate()+'–'+pd(e.e).getDate():pd(e.d).getDate(),wd=m?fm(e.d,o)+' – '+fm(e.e,o)+(sm?'':' '+fm(e.e,{month:'short'})):fm(e.d,o);
+const l2=e.f?[e.h&&'Dès '+e.h,e.n]:[e.n],place=[e.c,e.p].filter(Boolean).join(', ');
+return`<article class="ev"><div class="d">${day}<small>${esc(wd)}</small></div><div><b>${esc(e.a)}</b>${e.s||e.f?`<span class="tag">${esc(e.s||e.f)}</span>`:''}<p>${e.f?`<strong>${esc(e.t)}</strong>`:`<strong>${esc(place)}</strong>${e.v?' · '+esc(e.v):''}${km!=null?` · <span class="km">${km<25?'sur place':'à '+km+' km'}</span>`:''}`}</p><p>${[e.f?'':e.t,...l2].filter(Boolean).map(esc).join(' · ')} ${s?`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`:e.id?'Ajouté par toi':''}</p>${e.f||e.id?'':`<button class="det" data-d="${i}">Places, prix, sécurité</button>`}</div><div class="ac"><button class="f" data-f="${i}" aria-pressed="${isF(e)}" aria-label="Suivre ${esc(e.a)}" title="Suivre">♥</button><button class="cal" data-c="${i}" aria-label="Mettre dans mon calendrier" title="Mettre dans mon calendrier">＋</button>${e.id?`<button data-x="${i}" aria-label="Supprimer" title="Supprimer">×</button>`:''}</div></article>`}
+function list(a,g){let m='',h='';for(const e of a){const k=fm(e.d,{month:'long',year:'numeric'});if(k!==m){h+=(m&&g?'</div>':'')+(g?'<div class="g2">':'')+`<h3 class="mo">${k}</h3>`;m=k}h+=row(e,0)}return h+(g&&m?'</div>':'')}
+const dist=(a,b)=>{const r=Math.PI/180,x=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return Math.round(12742*Math.asin(Math.sqrt(x)))};
+const bloc=(t,a)=>a.length?`<h3 class="zone">${esc(t)}</h3>`+list(a.sort(by)):'';
+function near(A){const me=A.filter(e=>e.r==='me'),B=A.filter(e=>e.g);let h='';
+if(lieu.k==='p'){const pts=V?V.filter(v=>v.cc===lieu.cc):null,I=B.filter(e=>e.cc===lieu.cc);let O=[];
+if(pts?.length){const O0=B.filter(e=>e.cc!==lieu.cc),memo={};for(const e of O0)e.km=memo[e.g]??=pts.reduce((m,v)=>Math.min(m,dist(v.g,e.g)),1e9);O=O0.filter(e=>e.km<=300);if(!I.length&&!O.length)O=O0.sort((a,b)=>a.km-b.km).slice(0,8)}
+h=(bloc('Dans le pays : '+lieu.n,I)||`<p class="vide">Aucun concert annoncé ici pour le moment : ${esc(lieu.n)}.</p>`)+bloc(O.some(e=>e.km>300)?'Les plus proches':'Juste de l’autre côté de la frontière',O)}
+else{for(const e of B)e.km=dist(lieu.g,e.g);const I=B.filter(e=>e.km<25),P=B.filter(e=>e.km>=25&&e.km<=rad);
+h=(bloc('Sur place : '+lieu.n,I)||`<p class="vide">Pas de concert annoncé sur place : ${esc(lieu.n)}.</p>`)+bloc('À moins de '+rad+' km',P);if(!P.length)h+=bloc('Les plus proches',B.filter(e=>e.km>rad).sort((a,b)=>a.km-b.km).slice(0,6))}
+return h+bloc('Tes dates ajoutées',me)}
+const by=(a,b)=>a.d<b.d?-1:a.d>b.d?1:0;
+function draw(){all=[];const t=today(),C=[...D.concerts,...mine.filter(e=>!e.f)],S=[...D.sorties,...mine.filter(e=>e.f)];
+const none=onlyF&&!fol.size?'Touche le ♥ à côté d’un groupe pour le suivre.':'Aucune date ici pour le moment. Essaie une autre région ou un autre nom.';
+const A=C.filter(e=>end(e)>=t&&hit(e)).map(e=>({...e,km:null}));$('cr').hidden=!!lieu;$('ck').hidden=!lieu||lieu.k==='p';$('ef').hidden=!lieu;$('lc').innerHTML=lieu?near(A):list(A.filter(e=>!reg||e.r===reg||e.r==='me').sort(by))||`<p class="vide">${none}</p>`;
+$('ck').innerHTML=[100,300,600,1500].map(k=>`<button data-k="${k}" aria-pressed="${rad===k}">${k} km</button>`).join('');
+$('ls').innerHTML=list(S.filter(e=>e.d>=t&&hit(e)&&(!fmt||e.f===fmt)).sort(by),1)||`<p class="vide">${onlyF&&!fol.size?none:'Aucune sortie datée avec ces filtres.'}</p>`;
+$('lp').innerHTML=S.filter(e=>e.d<t&&hit(e)&&(!fmt||e.f===fmt)).sort((a,b)=>by(b,a)).slice(0,12).map(row).join('')||'<p class="vide">Rien récemment.</p>';
+$('cr').innerHTML=REG.map(([k,n])=>`<button data-r="${k}" aria-pressed="${reg===k}">${n}</button>`).join('');
+$('cf').innerHTML=FMT.map(([k,n])=>`<button data-m="${k}" aria-pressed="${fmt===k}">${n}</button>`).join('');
+$('nf').textContent=fol.size;$('fav').setAttribute('aria-pressed',onlyF);
+const n=D.concerts.filter(e=>e.r==='fr'&&end(e)>=t).sort(by)[0];if(n){const j=Math.round((pd(n.d)-pd(t))/864e5);$('nA').textContent=n.a;$('nT').textContent=fm(n.d,{weekday:'long',day:'numeric',month:'long'});$('nV').textContent=n.v+(n.v.includes(',')?'':', '+n.c);$('nL').textContent=j>0?'dans':'c’est';$('nJ').textContent=j>0?j:'J';$('nU').textContent=j>1?'jours':j>0?'jour':'maintenant'}}
+const ST={ok:['ok','Il est encore temps','Des billets étaient en vente au dernier relevé.'],non:['non','Trop tard en vente officielle','Les places officielles sont toutes parties.'],tot:['','C’est encore trop tôt','La vente n’a pas commencé.'],voir:['','À vérifier','Nous n’avons pas pu confirmer s’il reste des places.']};
+function fiche(e){const q=e.q||{e:e.s==='Complet'?'non':'voir'},v=D.salles?.[e.v],s=ST[q.e]||ST.voir,li=a=>'<ul>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>',o={weekday:'long',day:'numeric',month:'long',year:'numeric'},src=D.sources[e.u],A=(u,t)=>/^https:/.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+$('fd').innerHTML=`<div class="dh"><div><div class="big" id="ft">${esc(e.a)}</div><p>${esc(fm(e.d,o))}${e.e&&e.e!==e.d?' au '+esc(fm(e.e,o)):''}${q.h?', '+esc(q.h):''}<br>${esc([e.v,e.c,e.p].filter(Boolean).join(', '))}</p></div><button data-close aria-label="Fermer">×</button></div>
+<div class="db"><div class="st ${s[0]}"><b>${s[1]}</b>${s[2]} ${esc(q.n)}</div><h3>Prix</h3><p>${q.p?esc(q.p):'Prix pas encore relevé pour cette date.'}</p><p>${A(q.l,'Vérifier les places et les prix')||(src?A(src[1],'Voir la source : '+esc(src[0])):'')}</p>
+${v?`<div class="two"><div><h3>Tu peux entrer avec</h3>${li(v.ok)}</div><div><h3>Interdit</h3>${li(v.no)}</div></div><h3>Règles de la salle</h3>${li(v.i)}<p style="margin-top:10px">${A(v.u,'Site de la salle')}</p>`:`<h3>Règles de sécurité</h3><p>Le règlement de cette salle n’est pas encore dans l’agenda. Par prudence :</p>${li(['Prends un petit sac, plus petit qu’une feuille A4.','Laisse chez toi gourde, verre, appareil photo et perche à selfie.','Garde une pièce d’identité et ton billet chargé sur ton téléphone.','Si tu es mineur, regarde l’âge minimum et l’accompagnement exigé.'])}`}
+<h3>Évite les arnaques</h3><p>N’achète pas de billet en message privé. Passe par la billetterie officielle ou sa revente officielle entre fans.</p><p class="fin">Relevé du ${esc(fm(D.maj,{day:'numeric',month:'long',year:'numeric'}))}. Places, prix et règles peuvent changer, et la tournée peut imposer des règles plus strictes.</p></div>`;$('fd').showModal();$('fd').scrollTop=0}
+$('fd').addEventListener('click',e=>{if(e.target===$('fd')||e.target.closest('[data-close]'))$('fd').close()});
+let chain=Promise.resolve();const bad=()=>{$('msg').textContent='L’enregistrement n’a pas marché. Réessaie dans un instant.'};
+const save=(id,v)=>{keep();if(!col)pend.set(id,v);else chain=chain.then(()=>v?col.doc(id).set(v):col.doc(id).delete()).catch(bad)};
+const aid=k=>'a-'+encodeURIComponent(k).replace(/[^\w-]/g,c=>'_'+c.charCodeAt(0).toString(16));
+function follow(e){const on=isF(e);for(const k of on?keys(e):e.a.split(', ')){if(on?fol.delete(k):!fol.has(k)&&fol.add(k))save(aid(k),on?null:{kind:'artist',name:k})}keep();
+if(onlyF)draw();else{document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',isF(all[b.dataset.f])));$('nf').textContent=fol.size}}
+async function cal(e){const x=s=>String(s||'').replace(/[\\;,]/g,'\\$&').replace(/\n/g,' '),f=s=>s.replaceAll('-',''),z=pd(end(e));z.setDate(z.getDate()+1);
+const t=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Agenda K-pop//FR','BEGIN:VEVENT','UID:'+aid(e.a+e.d+(e.c||e.t))+'@agenda-kpop','DTSTAMP:'+new Date().toISOString().replace(/[-:]|\.\d+/g,''),'DTSTART;VALUE=DATE:'+f(e.d),'DTEND;VALUE=DATE:'+f(iso(z)),'SUMMARY:'+x(e.a+' – '+(e.t||e.f||'Concert')),'LOCATION:'+x([e.v,e.c,e.p].filter(Boolean).join(', ')),'END:VEVENT','END:VCALENDAR',''].join('\r\n');
+try{await dls.save({filename:norm(e.a).replace(/[^a-z0-9]+/g,'-')+'-'+e.d+'.ics',data:t})}catch{}}
+document.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const s=b.dataset;if(s.p)return petDo(s);
+if(s.d)fiche(all[s.d]);else if(s.o)pick(opts[s.o]);else if(b.id==='ef')pick(null);else if(s.k){rad=+s.k;keep();draw();document.querySelector(`[data-k="${rad}"]`).focus()}else if('r'in s){reg=s.r;keep();draw();document.querySelector(`[data-r="${reg}"]`).focus()}else if('m'in s){fmt=s.m;keep();draw();document.querySelector(`[data-m="${fmt}"]`).focus()}
+else if(s.f)follow(all[s.f]);else if(s.c)cal(all[s.c]);else if(s.x){const e=all[s.x];mine=mine.filter(m=>m.id!==e.id);save(e.id,null);draw()}
+else if(b.id==='fav'){onlyF=!onlyF;if(onlyF){reg='';leave()}draw()}});
+$('q').addEventListener('input',()=>{if($('q').value.trim()){reg='';leave();$('q').focus()}draw()});
+const nl=s=>norm(s).replace(/[-'’.]/g,' ').replace(/\bst\b/g,'saint').replace(/\bste\b/g,'sainte').replace(/\s+/g,' ').trim(),
+FR={Londres:'London',Bruxelles:'Brussels',Anvers:'Antwerpen',Gand:'Gent','Séoul':'Seoul',Tokyo:'Tokyo',Vienne:'Vienna','Genève':'Genève',Varsovie:'Warsaw',Cracovie:'Kraków',Lisbonne:'Lisbon',Barcelone:'Barcelona',Copenhague:'Copenhagen',Rome:'Rome',Venise:'Venice',Florence:'Florence',Naples:'Napoli',Turin:'Turin','Gênes':'Genoa',Munich:'Munich',Cologne:'Köln',Francfort:'Frankfurt am Main',Hambourg:'Hamburg',Mayence:'Mainz','Fribourg-en-Brisgau':'Freiburg','Athènes':'Athens',Moscou:'Moscow',Kiev:'Kyiv',Bucarest:'Bucharest','Pékin':'Beijing',Singapour:'Singapore','Hanoï':'Hanoi','Le Caire':'Cairo',Alger:'Algiers',Tanger:'Tangier','Marrakech':'Marrakesh',Casablanca:'Casablanca','Montréal':'Montréal','Québec':'Québec','La Haye':'The Hague','Séville':'Sevilla',Valence:'Valencia',Saragosse:'Zaragoza',Edimbourg:'Edinburgh',Douvres:'Dover',Prague:'Prague','Bâle':'Basel',Berne:'Bern',Lucerne:'Luzern',Liège:'Liège','Louvain':'Leuven',Namur:'Namur',Mexico:'Mexico City','Abou Dhabi':'Abu Dhabi',Dubaï:'Dubai'};
+let loading=null,P=[],sel=-1,opts=[];const dn=(()=>{try{return new Intl.DisplayNames('fr',{type:'region'})}catch{return{of:c=>c}}})();
+const villes=()=>loading??=fetch('villes.csv').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const al={};for(const k in FR)(al[FR[k]]??=[]).push(k);const seen=new Set,cc=new Set;
+V=t.trim().split('\n').slice(1).map(l=>{const[n,c,a,b,d]=l.split(',');cc.add(c);const f=al[n]&&!seen.has(n)?al[n][0]:n;seen.add(n);return{n:f,cc:c,g:[+a,+b],d,s:nl(f),o:f===n?'':nl(n)}});
+P=[...cc].map(c=>{let n=c;try{n=dn.of(c)}catch{}return{k:'p',n,cc:c,s:nl(n)}});$('ml').textContent='';draw()}).catch(()=>{loading=null;$('ml').textContent='La liste des villes n’a pas pu se charger. Réessaie dans un instant.'});
+function find(q){q=nl(q);if(!q||!V)return[];const p=P.filter(x=>x.s.startsWith(q)).slice(0,3),ex=[],st=[];for(const v of V){if(v.s===q||v.o===q)ex.push(v);else if(st.length<8&&(v.s.startsWith(q)||v.o.startsWith(q)))st.push(v)}return[...p.filter(x=>x.s===q),...ex.slice(0,5),...p.filter(x=>x.s!==q),...st].slice(0,7)}
+function sug(){opts=find($('lieu').value);sel=-1;$('sug').hidden=!opts.length;$('sug').innerHTML=opts.map((o,i)=>`<button type="button" data-o="${i}">${esc(o.n)}${o.d?' ('+esc(o.d)+')':''} <small>${o.k==='p'?'tout le pays':esc((P.find(p=>p.cc===o.cc)||{}).n)}</small></button>`).join('')}
+function pick(o){lieu=o?{k:o.k||'v',n:o.n,cc:o.cc,g:o.g}:null;$('lieu').value=o?o.n:'';$('sug').hidden=true;$('ml').textContent='';keep();draw()}
+$('lieu').addEventListener('focus',()=>villes());
+$('lieu').addEventListener('input',()=>{const x=$('lieu').value;if(!x&&lieu)pick(null);if(x!==lieu?.n)villes().then(()=>$('lieu').value===x&&document.activeElement===$('lieu')&&sug())});
+$('lieu').addEventListener('keydown',e=>{if(e.key==='Escape')$('sug').hidden=true;if((e.key==='ArrowDown'||e.key==='ArrowUp')&&!$('sug').hidden){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+opts.length)%opts.length;[...$('sug').children].forEach((b,i)=>b.classList.toggle('on',i===sel))}});
+$('fl').addEventListener('submit',async e=>{e.preventDefault();const x=$('lieu').value;if(!x.trim())return pick(null);await villes();const o=(sel>=0&&opts[sel])||find(x)[0];o?pick(o):V&&($('sug').hidden=true,$('ml').textContent='Je ne trouve pas ce lieu. Vérifie l’orthographe ou essaie la grande ville la plus proche.')});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('#fl'))$('sug').hidden=true});
+function view(){const h=['concerts','sorties'].includes(location.hash.slice(1))?location.hash.slice(1):'accueil';document.querySelectorAll('[data-v]').forEach(x=>x.hidden=!x.dataset.v.split(' ').includes(h));document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(h==='concerts')villes();scrollTo(0,0);return h}
+addEventListener('hashchange',view);view();if(lieu)$('lieu').value=lieu.n;
+const leave=()=>{if(!['#concerts','#sorties'].includes(location.hash))location.hash='concerts'};
+$('fm').addEventListener('submit',ev=>{ev.preventDefault();const T=$('iT').value,c=T==='Concert',e={id:'e-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),kind:'event',d:$('iD').value,a:$('iA').value.trim(),t:$('iN').value.trim(),c:$('iC').value.trim(),r:'me'};if(!c)e.f=T;if(!e.a||!e.d)return;
+mine.push(e);save(e.id,e);$('fm').reset();$('msg').textContent=e.a+' ajouté au '+fm(e.d,{day:'numeric',month:'long',year:'numeric'})+'.';draw()});
+// ---- la créature
+const COL={BLACKPINK:['#ff8fc0','#ff4fa0'],BTS:['#a67be0','#d9b8ff'],'Stray Kids':['#e5484d','#ffd9d9'],ATEEZ:['#ff9548','#ffd23f'],aespa:['#a9a4f5','#8df0e6'],ENHYPEN:['#e9785f','#ffe3c2'],TXT:['#6cc7f2','#c9f5ff'],SEVENTEEN:['#f7a8b8','#92a8d1'],TWICE:['#ffb38a','#ff5fa2'],BABYMONSTER:['#e8433f','#ffb3b3'],IVE:['#ff7f9f','#ffe08a'],'LE SSERAFIM':['#5c8df5','#cfe0ff'],ITZY:['#ff6fae','#ffe14d'],NCT:['#b6e84c','#eaffb0'],RIIZE:['#ff9a3d','#ffe0b0'],ILLIT:['#f5a3cf','#cfe6ff'],ZEROBASEONE:['#5aa7f0','#d5f0ff'],'Red Velvet':['#ff8674','#ffd2c9'],EXO:['#d8cfbd','#fff6df'],IU:['#b79af0','#ffe9a8'],TREASURE:['#64c3f0','#e2f7ff'],BIGBANG:['#ffd83d','#fff6b8'],SHINee:['#7edcd0','#dcfff8'],BOYNEXTDOOR:['#5b9bf0','#ffe066']};
+const SH={etoile:['Étoile','<path d="M0-34 9-11 33-9 15 7 21 31 0 18-21 31-15 7-33-9-9-11Z"/>'],lune:['Lune','<path d="M8-33A33 33 0 1 0 31 14 27 27 0 0 1 8-33Z"/>'],bulle:['Bulle','<circle r="30"/>'],fleur:['Fleur','<path d="M0-12C-14-42 14-42 0-12M0-12C26-32 38-6 12-3 38 6 22 32 6 11 6 40-20 34-7 10-28 24-40-2-12-3-34-14-22-36 0-12Z"/><circle r="15"/>'],
+cristal:['Cristal','<path d="M0-36 21-14 13 32H-13L-21-14Z"/><path d="M-21-14H21M0-36-8-14 0 32 8-14Z" fill="none" stroke-width="2.5"/>'],comete:['Comète','<path d="M-6-6C-26 4-34 20-38 34-20 30 2 24 16 8Z" opacity=".75"/><circle cx="10" cy="-9" r="22"/>'],nuage:['Nuage','<path d="M-22 20A15 15 0 0 1-24-9 18 18 0 0 1 8-19 15 15 0 0 1 29-1 11 11 0 0 1 24 20Z"/>'],papillon:['Papillon','<path d="M0-6C-10-36-40-30-36-6-34 8-16 8-8 4-28 10-24 32-12 30-4 28 0 16 0 8 0 16 4 28 12 30 24 32 28 10 8 4 16 8 34 8 36-6 40-30 10-36 0-6Z"/><path d="M0-14V22" stroke-width="6" stroke-linecap="round"/>'],planete:['Planète','<circle r="23"/><path d="M-21-8C-52 14-20 18 4 7 34-6 46-24 20-13" fill="none" stroke-linecap="round"/>'],eclair:['Éclair','<path d="M8-36-20 4H-3L-9 34 21-8H3Z"/>'],
+coeur:['Cœur','<path d="M0 32C-42 4-34-30-14-30-5-30 0-22 0-17 0-22 5-30 14-30 34-30 42 4 0 32Z"/>'],
+soleil:['Soleil','<path d="M0-37V-27M0 27V37M-37 0H-27M27 0H37M-26-26-19-19M19 19 26 26M-26 26-19 19M19-19 26-26" stroke-linecap="round" stroke-width="6"/><circle r="19"/>'],
+goutte:['Goutte','<path d="M0-36C10-16 24-4 24 10A24 24 0 0 1-24 10C-24-4-10-16 0-36Z"/>'],
+flamme:['Flamme','<path d="M2-36C8-20 26-10 24 12A24 23 0 0 1-24 12C-24 0-16-6-14-16-8-12-6-8-5-4 2-12 4-24 2-36Z"/><path d="M0 31C-12 29-12 14 1 6 12 16 12 29 0 31Z" opacity=".6" fill="#fff" stroke="none"/>'],
+champignon:['Champignon','<path d="M-12 2-14 28Q0 36 14 28L12 2Z"/><path d="M-34 4C-34-44 34-44 34 4Z"/><g fill="#fff" stroke="none"><circle cx="-14" cy="-10" r="6"/><circle cx="9" cy="-20" r="5"/><circle cx="19" cy="-5" r="4"/></g>'],
+chat:['Chat','<path d="M-28-34-11-22H11L28-34 31 4C31 40-31 40-31 4Z"/><g fill="#210a18" stroke="none"><circle cx="-12" cy="2" r="4"/><circle cx="12" cy="2" r="4"/><path d="M-4 11H4L0 16Z"/></g>'],
+ours:['Ours','<circle cx="-20" cy="-20" r="11"/><circle cx="20" cy="-20" r="11"/><circle cy="4" r="28"/><ellipse cy="13" rx="12" ry="9" fill="#fff" stroke="none"/><g fill="#210a18" stroke="none"><circle cx="-11" cy="-2" r="3.5"/><circle cx="11" cy="-2" r="3.5"/><circle cy="9" r="4"/></g>'],
+fantome:['Fantôme','<path d="M-26 32V-6C-26-46 26-46 26-6V32L13 22 0 32-13 22Z"/><g fill="#210a18" stroke="none"><ellipse cx="-9" cy="-8" rx="4" ry="6"/><ellipse cx="9" cy="-8" rx="4" ry="6"/></g>'],
+poisson:['Poisson','<path d="M16 0 36-19V19Z"/><path d="M-34 0C-18-30 14-27 23 0 14 27-18 30-34 0Z"/><circle cx="-17" cy="-5" r="4" fill="#210a18" stroke="none"/>'],
+fusee:['Fusée','<path d="M-6 22 0 38 6 22Z" fill="#fff"/><path d="M-14 2-27 27-10 21ZM14 2 27 27 10 21Z"/><path d="M0-38C18-22 18 6 12 22H-12C-18 6-18-22 0-38Z"/><circle cy="-9" r="6" fill="#fff" stroke-width="3"/>'],
+note:['Note','<path d="M-9 22V-22M28 14V-28" stroke-width="6"/><path d="M-12-27 31-36V-22L-12-13Z"/><ellipse cx="-18" cy="24" rx="11" ry="8"/><ellipse cx="19" cy="16" rx="11" ry="8"/>'],
+micro:['Micro','<path d="M-10 6H10L6 37H-6Z"/><circle cy="-13" r="22"/><path d="M-22-13H22M0-35V9" fill="none" stroke-width="2.5"/>'],
+glace:['Glace','<path d="M-19 2H19L0 38Z"/><path d="M-24 4C-34-46 34-46 24 4Q12-4 0 4-12-4-24 4Z"/>'],
+trefle:['Trèfle','<path d="M0 4Q2 26 11 36" fill="none" stroke-width="6" stroke-linecap="round"/><circle cx="-15" cy="4" r="15"/><circle cx="15" cy="4" r="15"/><circle cy="-19" r="15"/>'],
+sapin:['Sapin','<path d="M-5 26H5V37H-5Z"/><path d="M0-38 16-16H8L24 6H12L30 28H-30L-12 6H-24L-8-16H-16Z"/>'],
+donut:['Donut','<path fill-rule="evenodd" d="M0-32A32 32 0 1 0 .1-32ZM0-11A11 11 0 1 1-.1-11Z"/><path d="M-20-8-15-13M16-15 21-10M18 11 13 16M-14 17-19 12M0 22H6" stroke="#fff" stroke-linecap="round"/>'],
+cerise:['Cerise','<path d="M-13 6Q-6-20 12-35 16-14 17 10" fill="none"/><circle cx="-15" cy="17" r="15"/><circle cx="17" cy="21" r="14"/>'],
+parapluie:['Parapluie','<path d="M0-6V26Q0 37-12 32" fill="none" stroke-width="5" stroke-linecap="round"/><path d="M-35 2C-30-42 30-42 35 2Q23-7 12 2 0-7-12 2-23-7-35 2Z"/>']};
+const FX={non:['Fixe'],pulse:['Pulsation'],arc:['Arc-en-ciel'],etincelles:['Étincelles'],concert:['Mode concert']},PAT={uni:['Uni'],raye:['Rayures'],pois:['Pois']},DEC={non:['Rien'],ruban:['Ruban'],pendentif:['Pendentif']},HEX=x=>/^#[0-9a-f]{6}$/i.test(x);
+let ed=null;const base=g=>g?COL[g]||[hex(hue(g),.68),hex((hue(g)+40)%360,.82)]:['#ff8fc0','#fff36b'];
+const okP=p=>p&&typeof p.d==='string'&&p.d.length<4000&&/^[Mm][MmLlHhVvCcSsQqTtAaZz0-9 ,.\-\n]+$/.test(p.d)&&[p.k,p.x,p.y].every(Number.isFinite)&&p.k>0;
+const shp=l=>l.shape==='perso'?`<g transform="scale(${l.pd.k}) translate(${l.pd.x} ${l.pd.y})" stroke-width="${(4/l.pd.k).toFixed(2)}"><path fill-rule="evenodd" d="${esc(l.pd.d)}"/></g>`:SH[l.shape][1];
+const cfg=g=>{g=g||'';const l=(Array.isArray(pet.ls)?pet.ls:[]).find(x=>x&&x.g===g)||{},pk=(T,v,d)=>Object.hasOwn(T,v)?v:d;return{g,...(l.shape==='perso'&&okP(l.pd)?{shape:'perso',pd:l.pd}:{shape:pk(SH,l.shape,pk(SH,pet.shape,'etoile'))}),fx:pk(FX,l.fx,'non'),pat:pk(PAT,l.pat,'uni'),deco:pk(DEC,l.deco,'non'),c:HEX(l.c)?l.c:g===(pet.rank[0]||'')&&HEX(pet.c2)?pet.c2:base(g)[1],hc:HEX(l.hc)?l.hc:'#210a18',txt:String(l.txt||'').slice(0,10)}};
+const setL=o=>{const g=edG(),n={...cfg(g),...o};pet.ls=[...(Array.isArray(pet.ls)?pet.ls:[]).filter(x=>x&&x.g!==g),n].slice(-30);petSave()},edG=()=>ed!==null&&pet.rank.includes(ed)?ed:pet.rank[0]||'';
+const lum=h=>[1,3,5].reduce((a,i,k)=>a+parseInt(h.slice(i,i+2),16)*[.3,.59,.11][k],0);
+function stick(l,H=104){const K='#210a18',dark=lum(l.hc)<130,on=dark?'#fff':K,y=26;let p='';
+if(l.pat==='raye')for(let i=y+34;i<y+H-8;i+=16)p+=`<path d="M-9 ${i}L9 ${i-8}V${i-2}L-9 ${i+6}Z" fill="${l.c}"/>`;if(l.pat==='pois')for(let i=y+30,k=0;i<y+H-5;i+=10,k++)p+=`<circle cx="${k%2?4:-4}" cy="${i}" r="2.4" fill="${l.c}"/>`;
+const tx=l.txt?`${l.pat==='uni'?'':`<rect x="-7" y="${y+24}" width="14" height="${H-30}" rx="5" fill="${l.hc}"/>`}<text transform="translate(0 ${y+20+(H-20)/2}) rotate(-90)" text-anchor="middle" dominant-baseline="central" font-family="Unbounded,Arial,sans-serif" font-weight="800" font-size="${Math.min(12,(H-28)/(l.txt.length*.82)).toFixed(1)}" fill="${on}">${esc(l.txt)}</text>`:'';
+const de=l.deco==='ruban'?`<g fill="${l.c}" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"><path d="M0 48-9 72-2 69 4 74Z"/><path d="M0 46C-12 32-24 36-22 46-24 56-12 58 0 46 12 58 24 56 22 46 24 36 12 32 0 46Z"/><circle cy="46" r="4.5"/></g>`:l.deco==='pendentif'?`<path d="M9 48Q24 54 21 72" fill="none" stroke="${K}" stroke-width="2.5"/><path d="M21 70 25 78 34 79 27 85 30 94 21 89 12 94 15 85 8 79 17 78Z" fill="${l.c}" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/>`:'';
+const sp=l.fx==='etincelles'?'<g class="sp" fill="#fff" stroke="#210a18" stroke-width="1">'+[[-42,-30,7],[40,-36,9],[46,14,6],[-46,18,8],[0,-52,6],[-24,-50,5]].map(([x,z,r])=>`<path d="M${x} ${z-r}Q${x} ${z} ${x+r} ${z} ${x} ${z} ${x} ${z+r} ${x} ${z} ${x-r} ${z} ${x} ${z} ${x} ${z-r}Z"/>`).join('')+'</g>':'';
+return`<g class="fx-${l.fx}" style="--lc:${l.c}"><rect x="-9" y="${y}" width="18" height="${H}" rx="8" fill="${l.hc}" stroke="${K}" stroke-width="2"/>${p}${tx}<rect x="-13" y="${y}" width="26" height="14" rx="5" fill="#fff" stroke="${K}" stroke-width="2.5"/><g class="gl"><circle class="lf" r="50" opacity=".28"/><circle class="lf" r="41" opacity=".38"/></g><g class="lf" stroke="${K}" stroke-width="4" stroke-linejoin="round">${shp(l)}</g><circle cx="-8" cy="-9" r="4.5" fill="#fff"/>${sp}${de}</g>`}
+const hue=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;return h},hex=(h,l)=>{const f=n=>{const k=(n+h/30)%12,a=.75*Math.min(l,1-l);return Math.round(255*(l-a*Math.max(-1,Math.min(k-3,9-k,1)))).toString(16).padStart(2,'0')};return'#'+f(0)+f(8)+f(4)};
+const cols=()=>[HEX(pet.c1)?pet.c1:base(pet.rank[0])[0],cfg(pet.rank[0]).c];
+function drawPet(){const[a,b]=cols(),K='#210a18';$('pet').style.setProperty('--c1',a);$('pet').style.setProperty('--c2',b);
+$('ps').innerHTML=`<svg viewBox="0 0 300 310" role="img" aria-label="${esc(pet.name)}, ta petite créature, avec son lightstick"><ellipse cx="138" cy="294" rx="82" ry="11" fill="${K}" opacity=".16"/><g class="bob"><path d="M88 92C50 78 26 104 34 146 40 164 58 158 66 140Z" fill="${a}"/><path d="M188 92C200 70 178 44 160 60L152 84Z" fill="${a}"/><path d="M84 104C62 98 46 114 48 138 58 142 66 130 76 120Z" fill="#fff" opacity=".45"/>
+<ellipse cx="104" cy="284" rx="25" ry="14" fill="${a}"/><ellipse cx="172" cy="284" rx="25" ry="14" fill="${a}"/><path d="M138 66C196 66 218 118 214 186 212 250 186 284 138 284 90 284 64 250 62 186 58 118 80 66 138 66Z" fill="${a}"/><path d="M214 186C212 250 186 284 138 284 118 284 102 278 90 268 160 272 196 220 192 100 210 122 216 152 214 186Z" fill="${K}" opacity=".1"/>
+<path d="M138 98C176 98 194 122 192 152 190 184 168 196 138 196 108 196 86 184 84 152 82 122 100 98 138 98Z" fill="#fff6f0"/>
+<g fill="${K}"><ellipse class="eye" cx="114" cy="148" rx="10" ry="13"/><ellipse class="eye" cx="162" cy="148" rx="10" ry="13"/></g><circle cx="118" cy="143" r="4" fill="#fff"/><circle cx="166" cy="143" r="4" fill="#fff"/><circle cx="98" cy="169" r="8" fill="#ff9dbb"/><circle cx="178" cy="169" r="8" fill="#ff9dbb"/><path d="M128 166Q138 180 148 166Z" fill="${K}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>
+<path d="M76 206Q138 236 202 204L204 224Q138 256 74 226Z" fill="${b}"/><path d="M104 232 98 262 118 264 122 238Z" fill="${b}"/><path d="M72 216Q58 240 78 252" stroke="${a}" stroke-width="22" stroke-linecap="round" fill="none"/><g class="arm"><path d="M190 204Q216 196 228 178" stroke="${a}" stroke-width="25" stroke-linecap="round" fill="none"/><g transform="translate(230 70)">${stick(cfg(pet.rank[0]))}</g><circle cx="229" cy="178" r="14" fill="${a}"/></g></g></svg>`;
+$('pr').innerHTML=pet.rank.map((g,i)=>`<li><span class="n">${i+1}</span><b>${esc(g)}</b><span><button data-p="up" data-g="${i}" aria-label="Monter ${esc(g)}"${i?'':' disabled'}>↑</button><button data-p="dn" data-g="${i}" aria-label="Descendre ${esc(g)}"${i<pet.rank.length-1?'':' disabled'}>↓</button><button data-p="rm" data-g="${i}" aria-label="Retirer ${esc(g)}">×</button></span></li>`).join('')||'<li style="display:block">Choisis ton numéro 1 pour habiller ta créature.</li>';
+$('pp').innerHTML=Object.keys(COL).filter(g=>!pet.rank.includes(g)).slice(0,pet.rank.length?8:14).map(g=>`<button data-p="add" data-g="${esc(g)}">+ ${esc(g)}</button>`).join('');
+$('pf').innerHTML=pet.c1?'<button data-p="rc">Couleur du groupe</button>':'';
+const l=cfg(edG()),G=edG();$('ap').style.setProperty('--lc',l.c);$('ap').innerHTML=`<svg viewBox="-70 -66 140 240" role="img" aria-label="Ton lightstick : ${esc(l.shape==='perso'?l.pd.n||'ma forme':SH[l.shape][0])}">${stick(l,132)}</svg>${esc(G||'Mon premier lightstick')}`;
+$('ai0').textContent=G?(G===pet.rank[0]?pet.name+' tient celui-ci, car '+G+' est ton numéro 1.':pet.name+' le prendra quand '+G+' passera numéro 1.'):'Crée ton lightstick. Avec un classement, tu pourras en faire un par groupe.';
+$('ag').innerHTML=pet.rank.length>1?pet.rank.map(g=>`<button data-p="ed" data-g="${esc(g)}" aria-pressed="${g===G}">${esc(g)}</button>`).join(''):'';
+for(const[k,T]of[['shape',SH],['fx',FX],['pat',PAT],['deco',DEC]])$('a-'+k).innerHTML=Object.entries(T).map(([v,n])=>`<button data-p="ls" data-w="${k}" data-g="${v}" aria-pressed="${l[k]===v}">${n[0]}</button>`).join('');
+$('a-shape').innerHTML+=forms().map((f,i)=>{const on=l.shape==='perso'&&l.pd.d===f.d;return`<button data-p="mf" data-g="${i}" aria-pressed="${on}">${esc(f.n||'Ma forme')}</button>${on?`<button data-p="mx" data-g="${i}" aria-label="Supprimer la forme ${esc(f.n||'')}">Supprimer</button>`:''}`}).join('');
+if(document.activeElement!==$('lg'))$('lg').value=l.txt;$('hc').value=l.hc;if(document.activeElement!==$('pn'))$('pn').value=pet.name;$('c1').value=a;$('c2').value=l.c;$('pq').placeholder='Demande à '+pet.name+'…'}
+const bub=(t,me)=>{const p=document.createElement('p');p.textContent=t;if(me)p.className='me';$('pl').append(p);$('pl').scrollTop=1e6;return p};
+const nextOf=g=>{const t=today(),f=e=>[...keys(e)].some(k=>norm(k)===norm(g));return[D.concerts.filter(e=>f(e)&&end(e)>=t).sort((a,b)=>(a.r!=='fr')-(b.r!=='fr')||by(a,b))[0],D.sorties.filter(e=>f(e)&&e.d>=t).sort(by)[0]]};
+function say1(){const g=pet.rank[0],d=e=>fm(e.d,{day:'numeric',month:'long',year:'numeric'});if(!g)return`Coucou, moi c’est ${pet.name} ! De quels groupes es-tu fan ? Touche-les dans ton ordre préféré : le premier choisit mes couleurs.`;
+const[c,r]=nextOf(g);return`${g} est ton numéro 1, alors je porte ses couleurs ! `+(c?`Prochain concert ${c.r==='fr'?'en France':'annoncé'} : ${c.c}, le ${d(c)}. `:'')+(r?`Prochaine sortie : « ${r.t} »${norm(r.a)!==norm(g)?' de '+r.a:''}, le ${d(r)}.`:'')+(c||r?'':'Je n’ai pas encore de date pour ce groupe dans l’agenda.')}
+let turns=[],ai=null,ctl=null;
+function ld(){const t=today(),x=document.createElement('script');x.type='application/ld+json';x.textContent=JSON.stringify(D.concerts.filter(e=>e.r==='fr'&&e.d>=t&&e.v&&!/annoncer|vérifier/.test(e.v)&&!e.a.startsWith('KPop')).map(e=>({'@context':'https://schema.org','@type':'MusicEvent',name:e.a+' – '+e.t,startDate:e.d,endDate:e.e||e.d,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',location:{'@type':'Place',name:e.v,address:{'@type':'PostalAddress',addressLocality:e.c,addressCountry:e.cc}},performer:{'@type':'MusicGroup',name:e.a}}))).replace(/</g,'\\u003c');document.head.append(x)}
+function hello(){if(turns.length)return;$('pl').innerHTML='';bub(say1());quick()}
+function quick(){const g=pet.rank[0];$('pc').innerHTML=ai&&!ctl?(g?['Quoi de neuf pour '+g+' ?','Raconte-moi l’histoire de '+g,'Un groupe qui ressemble à '+g+' ?']:['Quel groupe écouter pour débuter ?','C’est quoi un lightstick ?']).map(q=>`<button data-p="ask" data-g="${esc(q)}">${esc(q)}</button>`).join(''):''}
+const petSave=()=>{save('pet',{...pet});drawPet();hello()};
+const setF=(g,on)=>{if(on===fol.has(g))return;on?fol.add(g):fol.delete(g);save(aid(g),on?{kind:'artist',name:g}:null);draw()};
+function addG(x){x=x.trim();if(!x)return;const g=[...Object.keys(COL),...D.concerts.concat(D.sorties).flatMap(keys)].find(k=>norm(k)===norm(x))||x;if(pet.rank.some(k=>norm(k)===norm(g))||pet.rank.length>=20)return;if(!pet.rank.length)pet.c1=pet.c2='';pet.rank.push(g);setF(g,true);petSave()}
+const forms=()=>(Array.isArray(pet.fo)?pet.fo:[]).filter(okP);
+const addF=(n,d)=>{const v=document.createElementNS('http://www.w3.org/2000/svg','svg'),p=document.createElementNS('http://www.w3.org/2000/svg','path');v.style.cssText='position:absolute;left:-999px;width:10px;height:10px';p.setAttribute('d',d);v.append(p);document.body.append(v);const b=p.getBBox();v.remove();const m=Math.max(b.width,b.height);if(!(m>1)||Math.min(b.width,b.height)<m*.03)return false;
+const f={n:n.slice(0,24),d,k:+(68/m).toFixed(4),x:+(-b.x-b.width/2).toFixed(2),y:+(-b.y-b.height/2).toFixed(2)};if(!okP(f))return false;pet.fo=[...forms().filter(o=>o.d!==d),f].slice(-8);setL({shape:'perso',pd:f});return true};
+const ALI={coeur:'heart amour',etoile:'star',lune:'moon',fleur:'flower rose marguerite',papillon:'butterfly',chat:'cat chaton',ours:'bear nounours ourson',poisson:'fish',fusee:'rocket',note:'musique music',micro:'microphone',glace:'ice cream cornet',sapin:'arbre tree',donut:'beignet',cerise:'cherry cerises',parapluie:'umbrella',soleil:'sun',flamme:'feu fire',goutte:'eau pluie',fantome:'ghost',champignon:'mushroom',nuage:'cloud',cristal:'crystal',eclair:'foudre',planete:'saturne',bulle:'ball balle',trefle:'clover',comete:'meteore'};
+const NON='Pas de marteau dans l’atelier : ce serait trop proche d’un vrai lightstick officiel, dont le design est protégé. Essaie un autre objet.';let busy=false;
+async function objet(q){q=q.trim();if(!q||busy)return;const n=norm(q).replace(/^(un|une|le|la|les|des|du|l')\s*/,'').trim(),am=t=>$('am').textContent=t;
+if(/marteau|maillet|hammer|mallet|망치/.test(n)||/뿅/.test(q))return am(NON);
+const k=Object.keys(SH).find(k=>k===n||norm(SH[k][0])===n||(ALI[k]||'').split(' ').includes(n));if(k){setL({shape:k});return am(SH[k][0]+' : c’est prêt !')}
+if(!ai)return am('Pas de forme toute prête pour ça. Tu peux la dessiner toi-même !');
+busy=true;$('oc').disabled=true;am('Je dessine : '+q+'… Ça peut prendre une minute.');
+try{const r=await ai.json(`Dessine une silhouette simple et originale de cet objet, comme une icône pleine reconnaissable, pour la tête d'un bâton lumineux inventé : ${JSON.stringify(q)}.
+Réponds seulement en JSON : {"d":"..."} où d est l'attribut d d'un seul élément SVG path, dans un carré de -50 à 50 centré sur 0,0, avec y vers le bas. Contour extérieur fermé par Z, courbes douces, 1 à 5 sous-tracés, trous possibles (fill-rule evenodd), formes larges, pas de détail fin, 1500 caractères maximum. Ne remplis pas tout le carré avec un fond.
+Réponds {"non":true} si la demande est un personnage connu, un logo, une marque, un lightstick officiel d'artiste ou un objet qui en décrit un (dont un marteau), une arme, un contenu sexuel, violent ou haineux, ou si ce n'est pas un objet, un animal ou une plante.`);
+if(r?.non)am('Je ne peux pas dessiner ça. Essaie un objet du quotidien, un animal ou une plante.');else if(typeof r?.d==='string'&&okP({d:r.d,k:1,x:0,y:0})&&addF(q[0].toUpperCase()+q.slice(1),r.d))am('Et voilà ! Pas ressemblant ? Appuie encore sur Créer, ou dessine-le.');else am('Le dessin est raté. Réessaie ou dessine-le toi-même.')}
+catch(e){am(ERR[e?.code]||'Ça n’a pas marché. Réessaie dans un instant, ou dessine-le toi-même.')}busy=false;$('oc').disabled=false}
+$('of').addEventListener('submit',e=>{e.preventDefault();objet($('ob').value)});
+let tr=[],cur=null;const pth=t=>{let d=`M${t[0]}`;for(let i=1;i<t.length-1;i++)d+=`Q${t[i]} ${Math.round((t[i][0]+t[i+1][0])/2)} ${Math.round((t[i][1]+t[i+1][1])/2)}`;return d+`L${t[t.length-1]}Z`};
+const dess=()=>{$('dc').innerHTML=`<path d="${tr.filter(t=>t.length>2).map(pth).join('')}" fill="${cfg(edG()).c}" fill-rule="evenodd" stroke="#210a18" stroke-width="6" stroke-linejoin="round"/>`+(cur?`<polyline points="${cur.join(' ')}" fill="none" stroke="#210a18" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`:'')};
+const at=e=>{const b=$('dc').getBoundingClientRect(),c=(v,o,w)=>Math.max(4,Math.min(276,Math.round((v-o)/w*280)));return[c(e.clientX,b.left,b.width),c(e.clientY,b.top,b.height)]};
+$('dc').addEventListener('pointerdown',e=>{e.preventDefault();cur=[at(e)];try{$('dc').setPointerCapture(e.pointerId)}catch{}dess()});
+$('dc').addEventListener('pointermove',e=>{if(!cur)return;const p=at(e),l=cur[cur.length-1];if(Math.hypot(p[0]-l[0],p[1]-l[1])>6&&cur.length<130){cur.push(p);dess()}});
+for(const n of['pointerup','pointercancel'])$('dc').addEventListener(n,()=>{if(cur?.length>2)tr.push(cur);cur=null;dess()});
+const any=T=>{const k=Object.keys(T);return k[Math.random()*k.length|0]};
+function petDo({p,g,w}){if(p==='ed'){ed=g;drawPet();document.querySelector('#ag [aria-pressed=true]')?.focus();return}if(p==='ls'){setL({[w]:g});document.querySelector(`#a-${w} [aria-pressed=true]`)?.focus();return}
+if(p==='dr'){const z=$('dz');z.hidden=!z.hidden;$('db').setAttribute('aria-expanded',!z.hidden);dess();return}if(p==='du'){tr.pop();return dess()}if(p==='dx'){tr=[];return dess()}
+if(p==='dk'){const n=1+Math.max(0,...forms().map(f=>+(/^Mon dessin (\d+)$/.exec(f.n)||[])[1]||0));if(!tr.length){$('am').textContent='Dessine d’abord une forme dans le cadre.';return}const ok=addF('Mon dessin '+n,tr.map(pth).join(''));$('am').textContent=ok?'Ton dessin est sur ton lightstick !':'Ton dessin est trop petit ou trop long. Essaie avec moins de traits.';if(ok){tr=[];dess();$('dz').hidden=true;$('db').setAttribute('aria-expanded',false);$('ap').scrollIntoView({block:'center'})}return}
+if(p==='mf'){const f=forms()[g];if(f)setL({shape:'perso',pd:f});return}if(p==='mx'){const f=forms()[g];pet.fo=forms().filter(o=>o!==f);return setL({shape:'etoile',pd:null})}
+if(p==='luck')return setL({shape:any(SH),fx:any(FX),pat:any(PAT),deco:any(DEC),hc:any({'#210a18':1,'#ffffff':1,'#ff74b4':1,'#6cc7f2':1,'#b79af0':1,'#fff36b':1})});
+if(p==='zero'){const G=edG();pet.ls=(pet.ls||[]).filter(x=>x.g!==G);if(G===(pet.rank[0]||'')){pet.c2='';pet.shape='etoile'}return petSave()}const r=pet.rank,i=+g,t=r[0];if(p==='ask')return ask(g);if(p==='add')return addG(g);if(p==='rc')pet.c1='';else if(p==='rm')setF(r.splice(i,1)[0],false);else{const j=p==='up'?i-1:i+1;if(j<0||j>=r.length)return;[r[i],r[j]]=[r[j],r[i]]}
+if(r[0]!==t)pet.c1=pet.c2='';petSave();if(p==='up'||p==='dn'){const j=p==='up'?i-1:i+1;(document.querySelector(`[data-p="${p}"][data-g="${j}"]:enabled`)||document.querySelector(`#pr [data-g="${j}"]:enabled`))?.focus()}}
+$('pd').addEventListener('submit',e=>{e.preventDefault();addG($('pg').value);$('pg').value=''});
+$('pn').addEventListener('change',()=>{pet.name=$('pn').value.trim()||'Lumi';petSave()});
+$('c1').addEventListener('change',()=>{pet.c1=$('c1').value;petSave()});$('c2').addEventListener('change',()=>setL({c:$('c2').value}));$('hc').addEventListener('change',()=>setL({hc:$('hc').value}));
+$('lg').addEventListener('input',()=>{const t=$('lg').value.trim(),l={...cfg(edG()),txt:t};$('ap').querySelector('svg').innerHTML=stick(l,132)});$('lg').addEventListener('change',()=>setL({txt:$('lg').value.trim()}));
+const ERR={not_granted:'Pour me parler, il faut autoriser le site à utiliser Claude. Recharge la page pour que je te le redemande.',rate_limited:'J’ai trop parlé pour le moment. Réessaie un peu plus tard.',session_expired:'Reconnecte-toi à Claude pour continuer à discuter.',refused:'Je ne peux pas répondre à ça. Pose-moi une autre question.'};
+function rules(){const t=today(),C=D.concerts.filter(e=>end(e)>=t).map(e=>[e.d+(e.e?'>'+e.e:''),e.a,e.t,e.c,e.p,e.v,e.s,e.n,e.q?.p].filter(Boolean).join('|')).join('\n'),S=D.sorties.map(e=>[e.d,e.a,e.t,e.f,e.n].filter(Boolean).join('|')).join('\n');
+return`Tu es ${JSON.stringify(pet.name)}, la petite créature mascotte du site Agenda K-pop. Tu es une IA et tu le dis si on te le demande. Tu parles français, tu tutoies, tu es joyeuse, chaleureuse et précise.
+Règles : réponds en 90 mots maximum, en texte simple sans markdown. Pour les dates, sers-toi d'abord de l'agenda ci-dessous. Pour l'actualité ou ce qui a pu changer, fais une recherche web si tu le peux. N'invente jamais une date, un prix ou un fait : dis quand tu ne sais pas. Rappelle de vérifier la billetterie officielle quand on parle de billets. Pas de paroles de chansons, pas de rumeurs sur la vie privée des artistes. Le public peut être jeune : reste adapté à tous les âges.
+Nous sommes le ${t}. Agenda relevé le ${D.maj}. Classement de la personne : ${pet.rank.map((g,i)=>i+1+'. '+g).join(', ')||'pas encore choisi'}.
+CONCERTS (date|artiste|tournée|ville|pays|salle|infos)
+${C}
+SORTIES (date|artiste|titre|format|infos)
+${S}`}
+async function ask(q){q=q.trim();if(!q||!ai||ctl)return;ctl=new AbortController;bub(q,1);turns.push({role:'user',content:q});const p=bub('Je réfléchis…');$('pb').textContent='Arrêter';$('pn0').textContent='';quick();
+let web=false;try{web=!!(await ai.limits()).webSearch}catch{}
+try{const r=await ai([{role:'user',content:rules()},...turns.slice(-12)],{cache:false,signal:ctl.signal,onText:({text})=>{p.textContent=text;$('pl').scrollTop=1e6},...(web?{webSearch:true}:{})});
+p.textContent=r.text+(r.truncated?' …':'');turns.push({role:'assistant',content:r.text});for(const s of(r.sources||[]).slice(0,4))if(/^https?:\/\//.test(s.url)){const a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noopener';a.textContent=s.title||s.url;p.append(a)}
+}catch(e){turns.pop();p.textContent=e?.code==='refused'?ERR.refused:e?.text||(e?.code==='cancelled'?'D’accord, je m’arrête.':ERR[e?.code]||'Oups, je n’ai pas réussi à répondre. Réessaie dans un instant.');if(['not_granted','sampling_disabled','not_declared','capability_disabled'].includes(e?.code)){ai=null;$('pa').hidden=true}}
+ctl=null;$('pb').textContent='Demander';quick();$('pl').scrollTop=1e6}
+$('pa').addEventListener('submit',e=>{e.preventDefault();if(ctl)return ctl.abort();const q=$('pq').value;if(!q.trim())return;$('pq').value='';ask(q)});
+(async()=>{try{const k=await window.claude?.use?.('desktop');if(!k?.install)return;const show=async()=>{const t=await k.install.state();$('ins').hidden=t!=='available';return t};await show();$('ins').addEventListener('click',async()=>{try{await k.install.request();if(await show()==='installed')$('im').textContent='C’est installé !'}catch{$('im').textContent='L’installation n’a pas abouti.'}})}catch{}})();
+drawPet();
+(async()=>{const no='Choisis tes groupes et crée ton lightstick : tout est gardé dans ce navigateur.';let x=null;try{x=await window.claude?.use?.('sample')}catch{}if(!x){$('pn0').textContent=no;return}ai=x;$('pa').hidden=false;$('pn0').textContent='Réponses générées par une IA, qui peut se tromper. Elles comptent dans ton usage de Claude.';quick()})();
+fetch('agenda.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{D=j;$('maj').textContent=fm(j.maj,{day:'numeric',month:'long',year:'numeric'});
+$('news').innerHTML=j.actus.map(([d,t,x,u])=>`<article><small>${fm(d,{day:'numeric',month:'long'})}</small><h3>${esc(t)}</h3><p>${esc(x)}</p><small>${j.sources[u]?`<a href="${esc(j.sources[u][1])}" target="_blank" rel="noopener">${esc(j.sources[u][0])}</a>`:''}</small></article>`).join('');
+$('wait').innerHTML=j.sansDate.map(([q,a,t])=>`<p><b>${esc(a)}</b> · ${esc(t)}<span>${esc(q)}</span></p>`).join('');
+$('src').innerHTML=[...new Map(Object.values(j.sources)).entries()].map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(', ')+'. Villes : GeoNames (CC BY 4.0)';draw();drawPet();hello();ld()}).catch(()=>{$('lc').innerHTML='<p class="vide">Les dates n’ont pas pu se charger. Recharge la page.</p>'});
+(async()=>{const cl=window.claude;if(!cl?.use)return;cl.use('downloads').then(d=>{if(d){dls=d;document.body.classList.add('dl')}}).catch(()=>{});
+try{const[db,u]=await Promise.all([cl.use('db'),cl.use('user')]);if(!db||!u)return;const id=await u.id();if(!id)return;const c=db.collection('data/users/'+id);
+c.onSnapshot(s=>{if(s.metadata?.fromCache&&!s.docs.length)return;const v=s.docs.map(d=>d.data()),first=!col;col=c;if(first&&pend.size){const w=[...pend];pend.clear();for(const[i,x]of w)save(i,x);return}const pt=v.find(x=>x.kind==='pet');if(pt){pet={...pet,...pt,rank:(Array.isArray(pt.rank)?pt.rank:[]).map(String).slice(0,20)};drawPet()}fol=new Set(v.filter(x=>x.kind==='artist').map(x=>x.name));mine=v.filter(x=>x.kind==='event'&&/^\d{4}-\d\d-\d\d$/.test(x.d)).map(x=>({...x}));keep();draw()},()=>{})}catch{}})();
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

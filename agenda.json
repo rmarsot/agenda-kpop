@@ -1,4 +1,4 @@
-{"maj":"2026-12-31",
+{"maj":"2027-01-01",
 "sources":{"bus": ["Korea JoongAng Daily", "https://www.koreajoongangdaily.com/korea/busan-gets-nod-for-50000capacity-megadome-to-host-yearround-sports-kpop-concerts/13048715"], "btt": ["Korea JoongAng Daily", "https://www.koreajoongangdaily.com/entertainment/bts-draws-nearly-5-million-fans-to-77-shows-during-2026-leg-of-arirang-world-tour/13048933"], "kard": ["Korea JoongAng Daily", "https://www.koreajoongangdaily.com/entertainment/mixedgender-group-kard-parts-ways-with-agency/13047665"], "iugr": ["Korea JoongAng Daily", "https://www.koreajoongangdaily.com/entertainment/iu-revises-lyrics-to-upcoming-single-after-kbs-deems-it-unfit-for-broadcast/13048645"], "iud": ["Soompi", "https://www.soompi.com/article/1901758wpp/iu-makes-generous-year-end-donations-to-6-organizations"], "aem": ["allkpop", "https://www.allkpop.com/article/2026/12/aespa-close-2026-with-eighth-million-seller-and-highest-spotify-debut-of-their-career"],
 "jae": ["Business Upturn", "https://businessupturn.com/entertainment/korean-drama/k-pop/ncts-jaehyun-announces-second-solo-album-jaehyun-set-for-january-25-comeback/"],
 "abl": ["allkpop", "https://www.allkpop.com/article/2026/12/former-fifty-fifty-trio-ablume-announce-2027-comeback-as-agency-apologizes-for-14-month-hiatus"],
@@ -30,7 +30,8 @@
 "ITZY": ["Yeji", "Lia", "Ryujin", "Chaeryeong", "Yuna"],
 "NCT": ["Johnny", "Taeyong", "Yuta", "Doyoung", "Jaehyun", "Jungwoo", "Haechan", "Renjun", "Jeno", "Jaemin", "Chenle", "Jisung", "Kun", "Ten", "Xiaojun", "Hendery", "Yangyang", "Sion", "Riku", "Yushi", "Jaehee", "Ryo", "Sakuya"],
 "ILLIT": ["Yunah", "Minju", "Moka", "Wonhee", "Iroha"],
-"RIIZE": ["Shotaro", "Eunseok", "Sungchan", "Wonbin", "Sohee", "Anton"]},
+"RIIZE": ["Shotaro", "Eunseok", "Sungchan", "Wonbin", "Sohee", "Anton"],
+"ZEROBASEONE": ["Sung Hanbin", "Kim Jiwoong", "Seok Matthew", "Kim Taerae", "Park Gunwook"]},
 "membres":[
 {"d": "2026-12-31", "m": "IU", "g": "", "t": "Des paroles modifiées avant la sortie", "x": "La chaîne KBS avait jugé « Good girl recipe » impossible à diffuser à cause de certains mots. IU a donc changé le texte de ce titre, attendu le 4 janvier avec son album « Unknown Person ».", "u": "iugr"},
 {"d": "2026-12-31", "m": "IU", "g": "", "t": "Des dons pour la fin d’année", "x": "La chanteuse a fait des dons à six organisations pour terminer l’année.", "u": "iud"},

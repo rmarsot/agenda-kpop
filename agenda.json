@@ -1,4 +1,4 @@
-{"maj":"2027-01-01",
+{"maj":"2027-01-02",
 "sources":{"idn": ["IDN Times", "https://idntimes.com/korea/kpop/idol-kpop-ini-debut-akting-di-2027-c1c2-01-fgtbv-lr9k8c"], "tzu": ["allkpop", "https://www.allkpop.com/article/2026/12/twices-tzuyu-announces-solo-path-in-handwritten-letter-vows-to-stay-in-the-group"], "katk": ["K-POPIT", "https://k-popit.com/articles/2027010150752"], "yuq": ["allkpop", "https://www.allkpop.com/article/2027/01/i-dles-yuqi-looks-back-on-life-at-27-in-new-four-part-documentary"], "hkj": ["hellokpop", "https://www.hellokpop.com/news/run-it-seoul-special-kicks-off-k-pops-january-2027-concert-surge-in-seoul/"], "winb": ["allkpop", "https://www.allkpop.com/article/2026/12/aespas-winter-donates-200-million-won-on-birthday-to-help-soldiers-and-patients"], "skny": ["TopStarNews", "https://global.topstarnews.net/en/articleView.html?idxno=16315916"], "zbs": ["STARNEWS", "https://www.starnewskorea.com/en/music/2026/12/31/2026123110520333045"], "bus": ["Korea JoongAng Daily", "https://www.koreajoongangdaily.com/korea/busan-gets-nod-for-50000capacity-megadome-to-host-yearround-sports-kpop-concerts/13048715"], "btv": ["allkpop", "https://www.allkpop.com/article/2026/12/bts-ring-in-2027-together-promise-fans-more-memories-ahead-of-february-tour-return"], "iugr": ["Korea JoongAng Daily", "https://www.koreajoongangdaily.com/entertainment/iu-revises-lyrics-to-upcoming-single-after-kbs-deems-it-unfit-for-broadcast/13048645"], "aem": ["allkpop", "https://www.allkpop.com/article/2026/12/aespa-close-2026-with-eighth-million-seller-and-highest-spotify-debut-of-their-career"],
 "jae": ["Business Upturn", "https://businessupturn.com/entertainment/korean-drama/k-pop/ncts-jaehyun-announces-second-solo-album-jaehyun-set-for-january-25-comeback/"],
 "abl": ["allkpop", "https://www.allkpop.com/article/2026/12/former-fifty-fifty-trio-ablume-announce-2027-comeback-as-agency-apologizes-for-14-month-hiatus"],
@@ -12,7 +12,7 @@
 ["2026-12-31", "aespa : un huitième disque au-dessus du million", "L’album « LEMONADE », sorti en mai, a dépassé le million d’exemplaires vendus. La tournée du groupe reprend le 14 janvier à Manchester et passe ensuite par Paris.", "aem"],
 ["2026-12-31", "ablume prépare son retour", "Le trio formé de Saena, Sio et Aran, anciennes membres de FIFTY FIFTY, sortira un mini-album au premier semestre 2027. Son agence s’excuse pour 14 mois sans activité et travaille avec une nouvelle équipe.", "abl"],
 ["2026-12-31", "KISS OF LIFE : Nouvel An à Séoul, puis le Japon", "Le groupe était au programme du 31 décembre au soir sur la place de Myeong-dong pour le passage à 2027. Il prépare aussi une tournée de rencontres avec ses fans, « WHAT! », dans trois villes japonaises en mars.", "kol"],
-["2026-12-31", "NMIXX : un compte Instagram pour chaque membre", "Les six chanteuses ouvriront leur propre compte le 1er janvier. Jusqu’ici, elles partageaient celui du groupe.", "nmx"]
+["2026-12-31", "NMIXX : un compte Instagram pour chaque membre", "Les six chanteuses devaient ouvrir leur propre compte le 1er janvier. Jusqu’ici, elles partageaient celui du groupe.", "nmx"]
 ],
 "groupes":{
 "BLACKPINK": ["JISOO", "JENNIE", "ROSÉ", "LISA"],
@@ -31,7 +31,8 @@
 "NCT": ["Johnny", "Taeyong", "Yuta", "Doyoung", "Jaehyun", "Jungwoo", "Haechan", "Renjun", "Jeno", "Jaemin", "Chenle", "Jisung", "Kun", "Ten", "Xiaojun", "Hendery", "Yangyang", "Sion", "Riku", "Yushi", "Jaehee", "Ryo", "Sakuya"],
 "ILLIT": ["Yunah", "Minju", "Moka", "Wonhee", "Iroha"],
 "RIIZE": ["Shotaro", "Eunseok", "Sungchan", "Wonbin", "Sohee", "Anton"],
-"ZEROBASEONE": ["Sung Hanbin", "Kim Jiwoong", "Seok Matthew", "Kim Taerae", "Park Gunwook"]},
+"ZEROBASEONE": ["Sung Hanbin", "Kim Jiwoong", "Seok Matthew", "Kim Taerae", "Park Gunwook"],
+"BOYNEXTDOOR": ["Sungho", "Riwoo", "Myung Jaehyun", "Taesan", "Leehan", "Woonhak"]},
 "membres":[
 {"d": "2027-01-01", "m": "Tzuyu", "g": "TWICE", "t": "Des projets solo, et toujours TWICE", "x": "Dans une lettre écrite à la main, elle annonce qu’elle va commencer des activités en solo tout en restant membre de TWICE. Elle remercie JYP Entertainment, mais ne donne encore ni projet ni date.", "u": "tzu"},
 {"d": "2027-01-01", "m": "Yuqi", "g": "i-dle", "t": "Un documentaire en quatre épisodes", "x": "« To You at 27 » arrive le 15 janvier sur la chaîne YouTube d’i-dle, puis les 20, 25 et 31 janvier. Il montre la création de son mini-album « 27 » et la préparation de ses fan-concerts en Chine.", "u": "yuq"},

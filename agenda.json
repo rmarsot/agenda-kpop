@@ -182,7 +182,7 @@
 {"d": "2027-01-19", "a": "EVNNE", "t": "Fan-concert ONE TAKE", "c": "Louisville", "p": "États-Unis", "v": "Mercury Ballroom", "r": "mo", "u": "smt", "cc": "US", "g": [38.25, -85.76]},
 {"d": "2027-01-19", "a": "ONEWE", "t": "O! NEW E!volution VI", "c": "Kansas City", "p": "États-Unis", "v": "Gem Theater", "r": "mo", "u": "smt", "cc": "US", "g": [39.1, -94.58]},
 {"d": "2027-01-19", "a": "1VERSE", "t": "2nd World Tour", "c": "Belgrade", "p": "Serbie", "r": "eu", "u": "nol", "cc": "RS", "g": [44.79, 20.45]},
-{"d": "2027-01-20", "a": "NTX", "t": "X:CONNECT", "c": "Paris", "p": "France", "v": "Alhambra", "r": "fr", "u": "alt", "cc": "FR", "g": [48.85, 2.35], "q": {"e": "ok", "p": "46,13 €", "h": "20 h", "l": "https://www.alhambra-paris.com/", "n": ""}},
+{"d": "2027-01-20", "a": "NTX", "t": "X:CONNECT", "c": "Paris", "p": "France", "v": "Alhambra", "r": "fr", "u": "alt", "cc": "FR", "g": [48.85, 2.35], "q": {"e": "ok", "p": "46,13 €", "h": "20 h", "l": "https://shotgun.live/en/events/ntx-2027-europe-tour-x-connect-paris", "n": ""}},
 {"d": "2027-01-20", "a": "ALL(H)OURS", "t": "RISE UP", "c": "Denver", "p": "États-Unis", "v": "The Oriental Theater", "r": "mo", "u": "smt", "cc": "US", "g": [39.74, -104.99]},
 {"d": "2027-01-21", "a": "Fin.K.L", "t": "Now Fin.K.L", "c": "Séoul", "p": "Corée du Sud", "v": "Jangchung Gymnasium", "r": "as", "n": "Enregistrement d’un show de la KBS, places sur demande", "u": "fkl", "cc": "KR", "g": [37.57, 126.98]},
 {"d": "2027-01-21", "a": "WONHO", "t": "NOCHE", "c": "Dallas", "p": "États-Unis", "v": "House of Blues", "r": "mo", "u": "smt", "cc": "US", "g": [32.78, -96.81]},
